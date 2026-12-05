@@ -109,11 +109,19 @@ p { margin: 0 0 1em; }
 .photo-band img { width: 100%; height: 340px; object-fit: cover; object-position: center 20%; }
 .photo-band img:nth-child(2) { object-position: center 30%; }
 
-/* ---------- Video ---------- */
+/* ---------- Watch & Listen ---------- */
 .video { padding-top: 5rem; }
 .video .section-head { margin-bottom: 2rem; }
-.video-frame { position: relative; aspect-ratio: 16 / 9; max-width: 960px; border-radius: var(--radius); overflow: hidden; background: var(--navy); box-shadow: 0 24px 50px rgba(13,23,54,.18); border: 6px solid #fff; }
+.media-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.6rem; align-items: start; }
+.media-card { background: #fff; border: 1px solid #e8e5de; border-radius: var(--radius); padding: 1.6rem; }
+.media-label { font-size: .75rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--copper); margin-bottom: .9rem; }
+.media-card h3 { font-size: 1.3rem; margin-bottom: .4rem; }
+.media-desc { color: var(--muted); font-size: .95rem; }
+.video-frame { position: relative; aspect-ratio: 16 / 9; border-radius: 10px; overflow: hidden; background: var(--navy); }
 .video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.podcast-player { display: block; border: 0; border-radius: 10px; margin: .4rem 0 .8rem; }
+.media-link { font-size: .9rem; font-weight: 600; color: var(--teal); text-decoration: none; }
+.media-link:hover { text-decoration: underline; }
 
 /* ---------- Book ---------- */
 .book { background: var(--navy); color: #d3d9e4; overflow: hidden; }
@@ -178,6 +186,7 @@ p { margin: 0 0 1em; }
   .cred:nth-child(3) { border-left: 0; padding-left: 0; }
   .cred { border-top: 1px solid #ece9e2; }
   .cred:nth-child(-n+2) { border-top: 0; }
+  .media-grid,
   .cards, .quotes-book, .quotes-pd, .contact-grid { grid-template-columns: 1fr; }
   .consult-intro { grid-template-columns: 1fr; gap: 2rem; }
   .book-grid, .about-grid { grid-template-columns: 1fr; gap: 2.5rem; }
